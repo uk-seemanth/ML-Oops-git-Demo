@@ -5,3 +5,4 @@ while n>0:
     n = n//10
     print('fayazzzz')
     print('seemuuuu')
+    print('rachi')
